@@ -1,1 +1,3 @@
-This is carrom project made using raylib and javascript collaboratively with greeshmanth
+# Carrom
+
+This is a carrom project made using Raylib and JavaScript, collaboratively developed with Greeshmanth.
