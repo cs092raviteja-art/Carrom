@@ -1,7 +1,7 @@
 const r = require("raylib");
 
 const create = function () {
-    const direction = 30 * (Math.PI / 180);
+    const direction = 270 * (Math.PI / 180);
     const magnitude = 100;
     const velocity = {
         x: magnitude * Math.cos(direction),
@@ -9,8 +9,8 @@ const create = function () {
     };
 
     return {
-        x: 0,
-        y: 0,
+        x: 250,
+        y: 250,
         radius: 25,
         color: r.MAROON,
         velocity,
