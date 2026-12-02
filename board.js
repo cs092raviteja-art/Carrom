@@ -1,12 +1,13 @@
 const r = require("raylib");
 
 const create = function (windowWidth, windowHeight) {
+    const borderWidth = 100;
     return {
-        x: 10,
-        y: 10,
-        width: windowWidth - 20,
-        height: windowHeight - 20,
-        color: { r: 151, g: 131, b: 108, a: 255 },
+        x: borderWidth,
+        y: borderWidth,
+        width: windowWidth - borderWidth * 2,
+        height: windowHeight - borderWidth * 2,
+        color: { r: 244, g: 210, b: 169, a: 255 },
     };
 };
 

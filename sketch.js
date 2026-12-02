@@ -18,10 +18,10 @@ const setup = function () {
 };
 
 const update = function (world) {
-    const { striker } = world;
+    const { striker, board } = world;
     const dt = r.GetFrameTime();
 
-    s.update(striker, dt);
+    s.update(striker, board, dt);
 };
 
 const draw = function (world) {
